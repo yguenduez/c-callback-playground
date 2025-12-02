@@ -1,0 +1,14 @@
+[package]
+name = "coerce_to_raw_c"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "methods"
+path = "src/closure_based_with_method.rs"
+
+[[bin]]
+name = "closures"
+path = "src/closure_based.rs"
+
+[dependencies]
